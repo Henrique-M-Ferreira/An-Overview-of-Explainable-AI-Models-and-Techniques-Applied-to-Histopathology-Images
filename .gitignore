@@ -1,0 +1,5 @@
+contrastive_learning/lung_colon_image_set/
+supervised_unsupurvised_first_analysis/IDC_regular_ps50_idx5/
+
+*.png
+*.pth
